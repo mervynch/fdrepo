@@ -1,0 +1,97 @@
+package com.fileobject;
+
+
+	import java.io.FileWriter;
+	import java.io.IOException;
+	import java.time.LocalDateTime;
+	import java.time.format.DateTimeFormatter;
+	import java.util.Scanner;
+
+	class Bank {
+
+	    private String accountNumber;
+	    private String accountHolderName;
+	    private double balance;
+
+	    public Bank(String accountNumber, String accountHolderName, double balance) {
+	        this.accountNumber = accountNumber;
+	        this.accountHolderName = accountHolderName;
+	        this.balance = balance;
+	    }
+
+	    public void deposit(double amount) {
+	        balance += amount;
+	    }
+
+	    public void withdraw(double amount) {
+	        if (amount <= balance) {
+	            balance -= amount;
+	        } else {
+	            System.out.println("Insufficient Balance!");
+	        }
+	    }
+
+	    public void saveTransactionToFile(String transactionType, double amount) {
+
+	        // Get current date and time
+	        LocalDateTime now = LocalDateTime.now();
+	        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd-MM-yyyy HH:mm:ss");
+	        String formattedDateTime = now.format(formatter);
+
+	        // try-with-resources
+	        try (FileWriter writer = new FileWriter("transactions.txt", true)) {
+
+	            writer.write("Account Number: " + accountNumber + "\n");
+	            writer.write("Account Holder: " + accountHolderName + "\n");
+	            writer.write("Transaction Type: " + transactionType + "\n");
+	            writer.write("Amount: " + amount + "\n");
+	            writer.write("Balance After Transaction: " + balance + "\n");
+	            writer.write("Date & Time: " + formattedDateTime + "\n");
+	            writer.write("-----------------------------------\n");
+
+	            System.out.println("Transaction saved successfully!");
+
+	        } catch (IOException e) {
+	            System.out.println("Error writing to file: " + e.getMessage());
+	        }
+	    }
+	}
+
+	public class BankingApp {
+
+	    public static void main(String[] args) {
+
+	        Scanner sc = new Scanner(System.in);
+
+	        System.out.println("Enter Account Number:");
+	        String accNo = sc.nextLine();
+
+	        System.out.println("Enter Account Holder Name:");
+	        String name = sc.nextLine();
+
+	        System.out.println("Enter Initial Balance:");
+	        double balance = sc.nextDouble();
+
+	        Bank account = new Bank(accNo, name, balance);
+
+	        System.out.println("1. Deposit");
+	        System.out.println("2. Withdraw");
+	        int choice = sc.nextInt();
+
+	        System.out.println("Enter Amount:");
+	        double amount = sc.nextDouble();
+
+	        if (choice == 1) {
+	            account.deposit(amount);
+	            account.saveTransactionToFile("Deposit", amount);
+	        } else if (choice == 2) {
+	            account.withdraw(amount);
+	            account.saveTransactionToFile("Withdraw", amount);
+	        } else {
+	            System.out.println("Invalid Choice");
+	        }
+
+	        sc.close();
+	    }
+	}
+}

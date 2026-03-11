@@ -1,0 +1,28 @@
+package com.file.inputoutput;
+
+import java.io.BufferedInputStream;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+
+public class TestBuffer {
+  public static void main(String [] args) {
+	  try {
+		FileInputStream fis=new FileInputStream("data.txt");
+		BufferedInputStream bfr=new BufferedInputStream(fis);
+	byte [] buffer =new byte[1024];
+	
+	while((byteRead=bfr.read(buffer))!=-1) {
+		new String(buffer, 0, byteRead);
+		System.out.println((char)byteRead);
+	}
+	  } catch (FileNotFoundException e) {
+		e.printStackTrace();
+	} catch (IOException e) {
+		// TODO Auto-generated catch block
+		e.printStackTrace();
+	}
+	 
+	  
+  }
+}

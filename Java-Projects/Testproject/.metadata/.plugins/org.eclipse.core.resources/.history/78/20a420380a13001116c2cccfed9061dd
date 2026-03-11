@@ -1,0 +1,32 @@
+package com.empotask;
+
+public class EmployeeSearch {
+	class Employee {
+	    private int id;
+	    private String name;
+	    private double salary;
+
+	    public Employee(int id, String name, double salary) throws InvalidSalaryException {
+	        if (salary < 0) {
+	            throw new InvalidSalaryException("Salary cannot be negative");
+	        }
+	        this.id = id;
+	        this.name = name;
+	        this.salary = salary;
+	    }
+
+	    public int getId() {
+	        return id;
+	    }
+
+	    public double getSalary() {
+	        return salary;
+	    }
+
+	    @Override
+	    public String toString() {
+	        return id + " " + name + " " + salary;
+	    }
+	}
+
+}

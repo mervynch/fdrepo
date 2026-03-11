@@ -1,0 +1,12 @@
+
+public class UseEmployee {
+	public static void main (String args []) {
+	Employee[] emp1=new Employee[5];
+	emp1[0]=new Employee();
+	emp1[1]=new Employee("adi",23,40000.0);
+	employees[2]=new Employee("tag",3,50000.0);
+	employees[3]=new Employee("vivek",1,60000.0);
+	employees[4]=new Employee("john",13,70000.0);
+	}
+}
+  

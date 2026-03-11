@@ -1,0 +1,17 @@
+package com.empotask;
+
+import java.util.*;
+
+public class EmployeeTest {
+	public static void main(String[] args) {
+
+        List<Employee> list = new ArrayList<>();
+
+        try {
+            list.add(new Employee(101, "John", 50000));
+            list.add(new Employee(102, "David", 65000));
+            list.add(new Employee(103, "Scott", 45000));
+        } catch (InvalidSalaryException e) {
+            System.out.println(e.getMessage());
+        }
+ 

@@ -1,0 +1,30 @@
+package com.stack;
+
+public class StackbyLinkedList {
+	private static class Node {
+		int data;
+		Node next;
+
+		Node(int data) {
+			this.data = data;
+			this.next = null;
+		}
+
+	}
+
+	private Node top;
+	StackbyLinkedList(){
+		top=null;
+		
+	}
+	public void push(int data){
+		Node newNode =new Node (data);
+		newNode.next=top;
+		top=newNode;
+	}
+
+
+	public static void mian(String[] args) {
+
+	}
+}

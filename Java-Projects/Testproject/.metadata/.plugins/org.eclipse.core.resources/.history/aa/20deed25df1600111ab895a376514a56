@@ -1,0 +1,16 @@
+package com.fileobject;
+
+import java.io.FileNotFoundException;
+import java.io.FileOutputStream;
+
+public class TestObject {
+public static void main(String [] args) {
+	Employee e1=new Employee(1,"adi",200);
+	try {
+		FileOutputStream f1=new FileOutputStream("empdata.txt");
+	} catch (FileNotFoundException e) {
+		// TODO Auto-generated catch block
+		e.printStackTrace();
+	}
+}
+}

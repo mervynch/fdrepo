@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.file.inputoutput.TestBufeer&apos; to &apos;TestBuffer&apos;&#x0A;- Original project: &apos;Demo&apos;&#x0A;- Original element: &apos;com.file.inputoutput.TestBufeer&apos;&#x0A;- Renamed element: &apos;com.file.inputoutput.TestBuffer&apos;&#x0A;- Update references to refactored element&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;TestBufeer&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.file.inputoutput{TestBufeer.java[TestBufeer" matchStrategy="1" name="TestBuffer" qualified="false" references="true" similarDeclarations="false" stamp="1772514705297" textual="false" version="1.0"/>
+</session>

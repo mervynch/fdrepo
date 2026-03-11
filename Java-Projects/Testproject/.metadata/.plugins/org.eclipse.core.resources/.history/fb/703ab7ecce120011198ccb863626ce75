@@ -1,0 +1,27 @@
+package com.mycollection;
+
+import java.util.ArrayList;
+
+public class TestArray {
+public static void main(String [] args) {
+	ArrayList<String>  aList=new ArrayList();
+		aList.add("vishnu");
+		aList.add("adi");
+		aList.add("tag");
+//		aList.add(4);
+		aList.get(2);
+		
+		System.out.println(aList.get(3));
+		System.out.println(aList);
+		for(String strObj : aList) {
+			System.out.println(strObj);
+		}
+		//iterator -traverse the element
+		iterable <String> it =aList.iterator();
+		while (it.hasNext()) {
+			System.out.println(aList+"Using iterator");
+		}
+	}
+}
+
+

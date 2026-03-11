@@ -1,0 +1,7 @@
+Account Number: 123
+Account Holder: adi
+Transaction Type: Deposit
+Amount: 200.0
+Balance After Transaction: 205.0
+Date & Time: 03-03-2026 11:51:59
+-----------------------------------

@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+/home/labuser/Java-Projects/Testproject/.metadata/.plugins/org.eclipse.jdt.core
+33143791.index
+3532120138.index
+1865797976.index

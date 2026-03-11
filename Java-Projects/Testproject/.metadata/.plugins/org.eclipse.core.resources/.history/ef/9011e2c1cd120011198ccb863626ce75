@@ -1,0 +1,19 @@
+package com.mycollection;
+
+import java.util.ArrayList;
+
+public class TestArray {
+public static void main(String [] args) {
+	ArrayList aList=new ArrayList();
+		aList.add("Ram");
+		aList.add("adi");
+		aList.add("tag");
+		aList.add(4);
+		aList.get(2);
+		
+		System.out.println(aList.get(3));
+		System.out.println(aList);
+	}
+}
+
+

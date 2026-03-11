@@ -1,0 +1,36 @@
+import java.util.Scanner;
+
+public class EmpMenu {
+ public static void main (String args []) {
+	 Scanner sc =new Scanner(System.in);
+	 Employee emp1=new Employee();
+	int choice;
+	Employee current=emp1;
+	do {
+		System.out.print("Enter the choice");
+		System.out.println("1.accept");
+		System.out.println("2.display");
+		System.out.println("3.increment of salary");
+		System.out.println("4.exit");
+		choice=sc.nextInt();
+		switch(choice) {
+		case 1:
+			current.accept();
+			break;
+		case 2:
+			current.display();
+			break;
+		case 3:
+			current.incrementSal();
+			break;
+		case 4:
+			System.out.println("Exiting code");
+			break;
+			default:
+				System.out.println("Invlaid Choice");
+	}
+	}while(choice!=4);
+		sc.close();
+		
+	
+	}}

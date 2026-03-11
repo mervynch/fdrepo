@@ -1,0 +1,43 @@
+package com.mycollection;
+
+import java.util.ArrayList;
+import java.util.Scanner;
+
+class Employee {
+	
+		private   String ename ;
+		private int empid;
+		 private     double sal;
+		 private static int counter = 100;
+		
+	public Employee(String string, double d) {
+			// TODO Auto-generated constructor stub
+		}
+	public void accept() {
+			   Scanner sc = new Scanner(System.in);
+			   
+			   ename=sc.nextLine();
+//					  System.out.print("Enter the id ");
+//			   empid=sc.nextInt();
+			   
+			  
+			  sal=sc.nextDouble();
+		   }
+	public void display() {
+		     System.out.println("Hi Welcome " +ename +" your id is " +empid +"and salary is "+sal);
+	}
+
+	public static void main(String []args) {
+	ArrayList emplist=new ArrayList();
+	emplist.add(new Employee("Adi",200000.0));
+	
+}
+	}
+
+
+
+
+
+
+
+

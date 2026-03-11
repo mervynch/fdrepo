@@ -1,0 +1,58 @@
+package com.mycollection;
+
+import java.util.ArrayList;
+import java.util.Scanner;
+
+public class TestEmployee1 {
+	private int empid;
+	private String name;
+	private double salary;
+	
+	static int counter = 0;
+	
+	public TestEmployee1(){
+		empid = 0;
+		name = "null";
+		salary = 0.0;
+	}
+	
+	TestEmployee1( String name, double salary){
+		empid = ++counter;
+		this.name = name;
+		this.salary = salary;
+	}
+	
+	public void acceptData( Scanner read ) {
+		empid = ++counter;
+		
+		System.out.println("Enter Employee Name: ");
+		read.nextLine();
+		name = read.nextLine();
+		
+		System.out.println("Enter Employee Salary: ");
+		salary = read.nextDouble();
+
+	}
+	
+	void displayData() {
+		System.out.println();
+		System.out.println("Employee Id: " + empid);
+		System.out.println("Employee Name: " + name);
+		System.out.println("Employee Salary: " + salary);
+	}
+
+
+	public static void main(String []args) {
+	ArrayList emplist=new ArrayList();
+	emplist.add(new Employee("Adi",200000.0));
+	
+}
+	}
+
+
+
+
+
+
+
+

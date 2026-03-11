@@ -1,0 +1,44 @@
+package com.file.inputoutput;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.FileOutputStream;
+import java.io.IOException;
+
+public class SourceFile {
+	public static void main(String[] args) throws FileNotFoundException {
+		String data;
+		try {
+			FileOutputStream fos = new FileOutputStream("source.txt");
+			data = "Hello , this source file text";
+			byte[] bytes = data.getBytes();
+
+			fos.write(bytes);
+			fos.close();
+		} catch (IOException e) {
+			System.out.println(e.getMessage());
+			e.printStackTrace();
+			System.out.println("File written successfully");
+		}
+		FileInputStream fis = new FileInputStream("source.txt");
+		FileOutputStream fos2 = new FileOutputStream("target.txt");
+		int byteData;
+		try {
+			while ((byteData = fis.read()) != -1) {
+				fos2.write(byteData);
+				try {
+					fis.close();
+					fos2.close();
+				} catch (IOException e) {
+					// TODO Auto-generated catch block
+					e.printStackTrace();
+				}
+
+			}
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		System.out.println("file copied from source to target file");
+	}
+}

@@ -1,0 +1,19 @@
+package com.file.inputoutput;
+
+import java.io.BufferedInputStream;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+
+public class TestBuffer {
+  public static void main(String [] args) {
+	  try {
+		FileInputStream fis=new FileInputStream("data.txt");
+		BufferedInputStream bfr=new BufferedInputStream(fis)
+	byte [] buffer =new byte[1024];
+	  } catch (FileNotFoundException e) {
+		e.printStackTrace();
+	}
+	 
+	  
+  }
+}

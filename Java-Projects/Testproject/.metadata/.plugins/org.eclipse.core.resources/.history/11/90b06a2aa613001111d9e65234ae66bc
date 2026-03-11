@@ -1,0 +1,12 @@
+package com.stack;
+
+public class StackbyLinkedList {
+ private static class Node{
+	 int data;
+	 Node next;
+	 
+ }
+ public static void mian (String [] args) {
+	 
+ }
+}

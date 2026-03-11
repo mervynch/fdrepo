@@ -1,0 +1,10 @@
+package com.fileobject;
+
+import java.io.FileOutputStream;
+
+public class TestObject {
+public static void main(String [] args) {
+	Employee e1=new Employee(1,"adi",200);
+	FileOutputStream f1=new FileOutputStream("data.txt")
+}
+}
